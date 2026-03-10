@@ -1,0 +1,3 @@
+Este proyecto consiste en una aplicación web desarrollada en Java utilizando Spring Boot, que permite a los usuarios calcular su Índice de Masa Corporal (IMC) y almacenar un historial de sus mediciones.
+
+La aplicación fue desarrollada siguiendo el patrón de arquitectura Modelo-Vista-Controlador (MVC) e integra una base de datos para almacenar la información de usuarios y los resultados de los cálculos realizados.
